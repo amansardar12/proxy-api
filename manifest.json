@@ -1,0 +1,15 @@
+{
+  "name": "Proxy Master",
+  "short_name": "Proxy",
+  "start_url": "https://amansardar12.github.io/proxy-api/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#00ffcc",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3067/3067624.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
